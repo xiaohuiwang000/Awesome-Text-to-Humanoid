@@ -77,6 +77,7 @@ Language-conditioned whole-body control that also consumes **visual** observatio
 For broader background, see also these community-curated lists: 
 - [awesome-text-to-motion](https://github.com/Zilize/awesome-text-to-motion)
 - [awesome-humanoid-robot-learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning).
+- [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai).
 
 Related skill-learning methods, physics-based character animation / generators, and datasets that support text-to-humanoid research but are not language controllers for physical humanoid robots.
 
